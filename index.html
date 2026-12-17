@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DevOps Task 6 - Static Website</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Hello, GitHub Pages!</h1>
+    <p>Hosted as part of Elevate Labs DevOps Internship - Task 6.</p>
+    <button id="pingBtn">Check Status</button>
+    <p id="statusText"></p>
+  </main>
+
+  <script>
+    document.getElementById("pingBtn").addEventListener("click", () => {
+      document.getElementById("statusText").textContent = "Live static site is running smoothly!";
+    });
+  </script>
+</body>
+</html>
